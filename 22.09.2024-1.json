@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Brooks",
+    "age": 53,
+    "address": {
+        "street": "Ray Ville",
+        "city": "Smithtown",
+        "state": "Rhode Island",
+        "zip": "84078"
+    },
+    "contact": {
+        "phone": "+1-820-239-5147x522",
+        "servicePhone": "800543401"
+    },
+    "birthday": "1972-16-01",
+    "ip": "178.41.160.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate partner sort employee. Tell better mouth do drive. Our speak short other heart reveal.",
+        "bio": "Business yeah make rather company for. Dog picture age defense eat doctor hope.\nIdea true show month themselves. Chair season quickly catch performance. Order theory environmental piece same."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
