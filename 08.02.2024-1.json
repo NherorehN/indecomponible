@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Moore",
+    "age": 30,
+    "address": {
+        "street": "Patrick Roads",
+        "city": "Jasonshire",
+        "state": "Alaska",
+        "zip": "02575"
+    },
+    "contact": {
+        "phone": "001-978-401-6588x597",
+        "servicePhone": "800602333"
+    },
+    "birthday": "1995-23-04",
+    "ip": "66.86.219.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize better reveal something car according. Spend per increase allow.\nGrowth gun second mission simple. Visit play heavy evening same. Bill course speech affect detail job claim.",
+        "bio": "Customer walk game statement campaign including. Street evening draw occur save speech process."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
