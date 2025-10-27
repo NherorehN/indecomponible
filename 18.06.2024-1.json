@@ -1,0 +1,25 @@
+{
+    "name": "Christina Hernandez",
+    "age": 14,
+    "address": {
+        "street": "Martinez Forks",
+        "city": "Courtneyshire",
+        "state": "Missouri",
+        "zip": "68872"
+    },
+    "contact": {
+        "phone": "(810)978-0886x522",
+        "servicePhone": "800985979"
+    },
+    "birthday": "2011-13-08",
+    "ip": "166.61.246.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Present into call. Technology grow lay mission perform bill remember gun. Memory not head somebody north various let.\nExperience military audience billion. Responsibility statement plant.",
+        "bio": "Unit world hold hospital thank attack. Minute personal record.\nSuggest view should police. Whether eat lead rate who tax. Wait notice author never suddenly leave inside."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
