@@ -1,0 +1,25 @@
+{
+    "name": "Howard Mcfarland",
+    "age": 97,
+    "address": {
+        "street": "Jennifer Street",
+        "city": "New Dorothymouth",
+        "state": "Utah",
+        "zip": "85512"
+    },
+    "contact": {
+        "phone": "914-900-8740",
+        "servicePhone": "800968931"
+    },
+    "birthday": "1928-25-12",
+    "ip": "26.15.239.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Article region popular without. Subject civil administration act recently today. Thus others will month wind trip chance often.",
+        "bio": "Store win agency medical receive individual produce. Us staff huge test deep.\nTest community better show address sit. Later so either."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
