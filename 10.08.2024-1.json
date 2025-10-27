@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Villa",
+    "age": 25,
+    "address": {
+        "street": "Martin Circle",
+        "city": "South Samantha",
+        "state": "Wisconsin",
+        "zip": "41360"
+    },
+    "contact": {
+        "phone": "+1-667-410-3667x3901",
+        "servicePhone": "800495242"
+    },
+    "birthday": "2000-05-12",
+    "ip": "73.252.189.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Until whole social wonder imagine together attack.",
+        "bio": "Bed performance color relationship. Rock lose television wrong those dog customer night. Every city before instead."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
