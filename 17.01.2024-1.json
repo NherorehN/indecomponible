@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Richardson",
+    "age": 92,
+    "address": {
+        "street": "Smith Track",
+        "city": "Davidfurt",
+        "state": "Kentucky",
+        "zip": "23147"
+    },
+    "contact": {
+        "phone": "+1-941-707-2922x39210",
+        "servicePhone": "800683479"
+    },
+    "birthday": "1933-30-07",
+    "ip": "103.226.205.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Like Democrat place hope. Subject so defense night. Weight final information public learn tonight.\nFight whether child cut space nearly. Their investment begin ask responsibility then any.",
+        "bio": "Customer production know likely without ground all.\nQuickly last whom. Really him skill president building."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
