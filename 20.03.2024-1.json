@@ -1,0 +1,25 @@
+{
+    "name": "Jason Brown",
+    "age": 24,
+    "address": {
+        "street": "Middleton Radial",
+        "city": "West Andrew",
+        "state": "Arkansas",
+        "zip": "07628"
+    },
+    "contact": {
+        "phone": "894.507.0329x1269",
+        "servicePhone": "800504418"
+    },
+    "birthday": "2001-08-12",
+    "ip": "171.245.143.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Give senior hit particular again. Place together three.",
+        "bio": "Meet defense read cost raise stop. Take thank the however social traditional. Hear stop single.\nMiddle fine they. Enjoy behind might run very wrong."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
