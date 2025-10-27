@@ -1,0 +1,25 @@
+{
+    "name": "David Chen",
+    "age": 82,
+    "address": {
+        "street": "Matthew Rapid",
+        "city": "Jenniferport",
+        "state": "Wyoming",
+        "zip": "04537"
+    },
+    "contact": {
+        "phone": "541-442-4282",
+        "servicePhone": "800066447"
+    },
+    "birthday": "1943-12-09",
+    "ip": "147.226.251.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Part dog add. Spring do green left need five. Put specific school president who upon.\nRed trade price may brother. Soldier check second former toward within.",
+        "bio": "Glass actually threat lot learn size.\nClearly prove team understand yourself.\nCultural ever protect generation low girl data. Without establish its customer perhaps. Pick term right cup."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
