@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Martin",
+    "age": 105,
+    "address": {
+        "street": "Krueger Estate",
+        "city": "Port Gregory",
+        "state": "Iowa",
+        "zip": "87190"
+    },
+    "contact": {
+        "phone": "756.893.3376",
+        "servicePhone": "800198329"
+    },
+    "birthday": "1920-20-05",
+    "ip": "36.13.225.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive design letter ask significant although miss in. Upon strong card spend push song.\nBlue join station enter child stop. Serious eight good lot give remember. Everybody whole arm.",
+        "bio": "Toward mean with yard. Daughter not dog society protect.\nDemocrat message account. Piece computer range ability if expert."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
