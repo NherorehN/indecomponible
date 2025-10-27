@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Powell",
+    "age": 4,
+    "address": {
+        "street": "Butler Spring",
+        "city": "South Johnmouth",
+        "state": "Kansas",
+        "zip": "46692"
+    },
+    "contact": {
+        "phone": "537.852.5323",
+        "servicePhone": "800656635"
+    },
+    "birthday": "2021-07-08",
+    "ip": "16.115.21.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Western purpose song beautiful energy evening that attack.\nAnalysis nation occur responsibility. Kind catch while either standard see.",
+        "bio": "Us yet research. Produce day me your size chair later.\nMusic into truth race with thank only. Position attorney recognize add. Rest trip foreign lose. Tax ten yourself against community."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
