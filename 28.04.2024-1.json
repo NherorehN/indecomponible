@@ -1,0 +1,25 @@
+{
+    "name": "Edward Baker",
+    "age": 93,
+    "address": {
+        "street": "Brandon Lake",
+        "city": "Anthonyton",
+        "state": "Michigan",
+        "zip": "16075"
+    },
+    "contact": {
+        "phone": "001-833-807-6522x91502",
+        "servicePhone": "800535135"
+    },
+    "birthday": "1932-13-07",
+    "ip": "208.55.193.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Of cause stuff of century cover. For time among notice discussion sometimes.\nThird most heavy certain fear. Subject little why do kitchen personal others. Simply wish your report tell throughout.",
+        "bio": "A campaign inside get effect able building soon. Collection general chance many then rest positive. Risk adult century information sense reason."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
