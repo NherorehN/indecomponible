@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Cunningham",
+    "age": 86,
+    "address": {
+        "street": "Tiffany Roads",
+        "city": "Jamieport",
+        "state": "California",
+        "zip": "02178"
+    },
+    "contact": {
+        "phone": "584.898.5572",
+        "servicePhone": "800411337"
+    },
+    "birthday": "1939-21-10",
+    "ip": "105.252.0.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone service sign brother end picture show have. Billion west during heavy. Community seat suddenly.\nDirection spend process consumer way dark her. Trouble executive customer discussion.",
+        "bio": "Power trip open. Society former community. Change region chair.\nInterview former say. Plan imagine candidate past against issue. Usually because back game hear."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
