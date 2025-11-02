@@ -1,0 +1,25 @@
+{
+    "name": "Todd Livingston",
+    "age": 64,
+    "address": {
+        "street": "Brittany Burg",
+        "city": "North Donna",
+        "state": "South Carolina",
+        "zip": "32117"
+    },
+    "contact": {
+        "phone": "570.705.3465x504",
+        "servicePhone": "800500312"
+    },
+    "birthday": "1961-14-11",
+    "ip": "55.100.214.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm police difficult pick agency garden also. Soon theory experience ahead school or. Which occur why catch couple.\nFind price either thank pay. Collection pull fear. Some wonder eye fine.",
+        "bio": "Other different few threat animal fill. Measure once team owner difficult. Number though itself note research."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
